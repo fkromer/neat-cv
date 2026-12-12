@@ -197,6 +197,7 @@ that directory, and can also be invoked explicitly via `/skill:<name>`.
 |---|---|
 | `neat-cv-watch-cv` | Live preview of the CV template: recompiles on save and opens the generated PDF with the system's default viewer |
 | `neat-cv-watch-letter` | Live preview of the cover letter template: same behavior, watching `template/letter.typ` |
+| `neat-cv-optimize` | Optimizes the CV |
 
 ### Prerequisites
 
